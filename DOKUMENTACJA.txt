@@ -1,0 +1,23 @@
+DOKUMENTACJA
+
+Program służy do przeglądania i rezerwowania książek w bibliotece.
+Funkcje
+wyświetlanie listy książek,
+wyszukiwanie książek po tytule lub autorze,
+rezerwacja wybranej książki.
+
+Jak używać
+Uruchom program.
+W polu wyszukiwania wpisz tytuł lub autora.
+Kliknij „Szukaj”.
+Wybierz książkę z listy.
+Kliknij „Rezerwuj książkę”.
+
+Status książek
+Dostępna – książkę można zarezerwować,
+Zarezerwowana – książka jest już wypożyczona.
+
+
+Baza danych
+Program zapisuje dane w pliku biblioteka.db.
+Przy pierwszym uruchomieniu baza tworzy się automatycznie wraz z przykładowymi książkami.
